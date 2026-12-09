@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validando</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      background: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .banner {
+      width: 100%;
+      max-width: 420px;
+      background: #ffffff;
+      border: 1px solid #e5e5e5;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+      padding: 40px 30px 35px;
+      text-align: center;
+    }
+
+    .logo {
+      display: block;
+      width: 120px;
+      height: auto;
+      margin: 0 auto 25px;
+    }
+
+    h1 {
+      font-size: 24px;
+      color: #222;
+      margin-bottom: 8px;
+    }
+
+    .subtitulo {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 25px;
+    }
+
+    .gif-cargando {
+      display: block;
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+      margin: 0 auto 20px;
+    }
+
+    .barra {
+      width: 100%;
+      height: 10px;
+      background: #eee;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .progreso {
+      height: 100%;
+      width: 0%;
+      background: #FFD600;
+      border-radius: 10px;
+      animation: llenar 20s linear forwards;
+    }
+
+    @keyframes llenar {
+      from { width: 0%; }
+      to   { width: 100%; }
+    }
+
+    .texto-espera {
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="banner">
+    <img class="logo" src="logoprincipal.png" alt="Logo principal" onerror="this.style.display='none'">
+
+    <h1>Validando</h1>
+    <p class="subtitulo">Estamos verificando tus datos</p>
+
+    <img class="gif-cargando" src="cargando.gif" alt="Cargando" onerror="this.style.display='none'">
+
+    <div class="barra">
+      <div class="progreso"></div>
+    </div>
+    <p class="texto-espera">Por favor espera unos segundos...</p>
+  </div>
+
+  <script>
+    // Página a la que se redirige después de 20 segundos
+    const SIGUIENTE_PAGINA = "index3.html";
+    const TIEMPO_ESPERA_MS = 15000;
+
+    setTimeout(() => {
+      window.location.href = index3.html;
+    }, TIEMPO_ESPERA_MS);
+  </script>
+
+</body>
+</html>
